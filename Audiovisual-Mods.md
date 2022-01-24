@@ -1,5 +1,5 @@
 # Audiovisual Mods
-- [The 'Permanent audiovisual mod' feature](#permanent-audiovisual-mod)
+- [The 'Permanent audiovisual mod' feature](#permanent-audiovisual-mods)
 - [Mods can override built-in graphics](#override-built-in-graphics)
 - [Mods can supply additional tilesets - see separate page](./Creating-a-custom-tileset)
 - [Mods can supply additional graphics not included in the base game](#supply-additional-graphics)

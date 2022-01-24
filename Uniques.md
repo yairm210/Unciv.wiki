@@ -47,7 +47,7 @@ As seen in the above example, in order to provide flexibility and generalization
 
 ### Generated Documentation
 
-This part of the wiki is human-edited and partially out of date. However, we now have automatically generated documentation, complete for all Uniques that have been updated to the new UniqueType system. It is part of the main source tree and [can be found here.](/yairm210/Unciv/blob/master/docs/uniques.md). This version should always be up-to-date with the uniques and conditionals currently supported in the game.
+This part of the wiki is human-edited and partially out of date. However, we now have automatically generated documentation, complete for all Uniques that have been updated to the new UniqueType system. It is part of the main source tree and [can be found here.](https://github.com/${GITHUB_REPOSITORY}/tree/master/docs/uniques.md). This version should always be up-to-date with the uniques and conditionals currently supported in the game.
 
 ### Unique locations
 
@@ -920,19 +920,19 @@ Some of the terrain uniques have gameplay effect, others are used only for map g
 
 "Rare feature"
 
-"Always Fertility [amount] for Map Generation" - see [Regions](https://github.com/yairm210/Unciv/wiki/Regions)
+"Always Fertility [amount] for Map Generation" - see [Regions](./Regions)
 
-"[amount] to Fertility for Map Generation" - see [Regions](https://github.com/yairm210/Unciv/wiki/Regions)
+"[amount] to Fertility for Map Generation" - see [Regions](./Regions)
 
-"A Region is formed with at least [amount]% [simpleTerrain] tiles, with priority [amount]" - see [Regions](https://github.com/yairm210/Unciv/wiki/Regions)
+"A Region is formed with at least [amount]% [simpleTerrain] tiles, with priority [amount]" - see [Regions](./Regions)
 
-"A Region is formed with at least [amount]% [simpleTerrain] tiles and [simpleTerrain] tiles, with priority [amount]" - see [Regions](https://github.com/yairm210/Unciv/wiki/Regions)
+"A Region is formed with at least [amount]% [simpleTerrain] tiles and [simpleTerrain] tiles, with priority [amount]" - see [Regions](./Regions)
 
-"A Region can not contain more [simpleTerrain] tiles than [simpleTerrain] tiles" - see [Regions](https://github.com/yairm210/Unciv/wiki/Regions)
+"A Region can not contain more [simpleTerrain] tiles than [simpleTerrain] tiles" - see [Regions](./Regions)
 
-"Base Terrain on this tile is not counted for Region determination" - see [Regions](https://github.com/yairm210/Unciv/wiki/Regions)
+"Base Terrain on this tile is not counted for Region determination" - see [Regions](./Regions)
 
-"Considered [terrainQuality] when determining start locations" - see [Regions](https://github.com/yairm210/Unciv/wiki/Regions)
+"Considered [terrainQuality] when determining start locations" - see [Regions](./Regions)
 
 
 # Resource Uniques
@@ -945,7 +945,7 @@ Some of the terrain uniques have gameplay effect, others are used only for map g
 
 
 # ModOptions Uniques
-These are valid only in a [ModOptions.json](/yairm210/Unciv/wiki/Miscellaneous-JSON-files#modoptionsjson) file.
+These are valid only in a [ModOptions.json](./Miscellaneous-JSON-files#modoptionsjson) file.
 
 |unique|comment|
 |------|-------|
