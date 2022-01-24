@@ -10,9 +10,9 @@ Each civ has some basic information - what the civ name is, the leader's name, c
 
 In addition, each civ has flavor text when declaring war, intoduction etc.
 
-All of these need to be filled in in [Nations.json](https://github.com/${GITHUB_REPOSITORY}/tree/master/android/assets/jsons/Civ%20V%20-%20Gods%20&%20Kings/Nations.json)
+All of these need to be filled in in [Nations.json](https://github.com/yairm210/Unciv/tree/master/android/assets/jsons/Civ%20V%20-%20Gods%20&%20Kings/Nations.json)
 
-Adding your Civ and leader names in the [Nations translation file](https://github.com/${GITHUB_REPOSITORY}/tree/master/android/assets/jsons/Translations/Diplomacy%2CTrade%2CNations.json)
+Adding your Civ and leader names in the [Nations translation file](https://github.com/yairm210/Unciv/tree/master/android/assets/jsons/Translations/Diplomacy%2CTrade%2CNations.json)
 will notify translators that they should translate them =)
 
 [comment]: <> (TODO: Broken link. Obsolete?)
@@ -23,7 +23,7 @@ Each civ has an icon, like the wreath for Rome, for instant identification.
 
 All of these icons are white on a transparent background, and are 100x100 pixels - see [icon considerations](#icon-considerations) for details
 
-You'll need to put your icon in the [NationIcons folder](https://github.com/${GITHUB_REPOSITORY}/tree/master/android/Images/NationIcons).
+You'll need to put your icon in the [NationIcons folder](https://github.com/yairm210/Unciv/tree/master/android/Images/NationIcons).
 
 Same as with the nation name and leader name, the unique ability should also be put in the Nations translation file for bonus points =)
 
@@ -34,24 +34,24 @@ But apart from the flavor, they are boring gameplay-wise, so now we need to add 
 
 ## Adding unique units
 
-Units in general are added in the [Units.json](https://github.com/${GITHUB_REPOSITORY}/tree/master/android/assets/jsons/Civ%20V%20-%20Gods%20&%20Kings/Units.json) file, with an icon in the
- [UnitIcons](https://github.com/${GITHUB_REPOSITORY}/tree/master/android/Images.Construction/UnitIcons) folder.
+Units in general are added in the [Units.json](https://github.com/yairm210/Unciv/tree/master/android/assets/jsons/Civ%20V%20-%20Gods%20&%20Kings/Units.json) file, with an icon in the
+ [UnitIcons](https://github.com/yairm210/Unciv/tree/master/android/Images.Construction/UnitIcons) folder.
 
 The icon must be 200x200 pixels, white on transparent background - see [icon considerations](#icon-considerations) for details
 
 Remember that these are unique units, so search for an existing unique unit to see how they replace their regular counterparts!
 
-Again, [translation file](https://github.com/${GITHUB_REPOSITORY}/tree/master/android/assets/jsons/Translations/Units%2CPromotions.json) for bonus points!
+Again, [translation file](https://github.com/yairm210/Unciv/tree/master/android/assets/jsons/Translations/Units%2CPromotions.json) for bonus points!
 
 [comment]: <> (TODO: Broken link. Obsolete? AFAIK translation's only via `template.properties` &#40;and automatic stuff from JSONs&#41; nowadays.)
 
 ## Adding unique buildings
 
-Same as the units - info is in the [Buildings.json](https://github.com/${GITHUB_REPOSITORY}/tree/master/android/assets/jsons/Civ%20V%20-%20Gods%20&%20Kings/Buildings.json) file 
-and icons in the [BuildingIcons](https://github.com/${GITHUB_REPOSITORY}/tree/master/android/Images.Construction/BuildingIcons) folder, 
+Same as the units - info is in the [Buildings.json](https://github.com/yairm210/Unciv/tree/master/android/assets/jsons/Civ%20V%20-%20Gods%20&%20Kings/Buildings.json) file 
+and icons in the [BuildingIcons](https://github.com/yairm210/Unciv/tree/master/android/Images.Construction/BuildingIcons) folder, 
 same rules for the icons apply (200x200 pixels, icon considerations)
 
-Again, [translation file](https://github.com/${GITHUB_REPOSITORY}/tree/master/android/assets/jsons/Translations/Buildings.json) for bonus points!
+Again, [translation file](https://github.com/yairm210/Unciv/tree/master/android/assets/jsons/Translations/Buildings.json) for bonus points!
 
 [comment]: <> (TODO: Broken link. Obsolete? AFAIK translation's only via `template.properties` &#40;and automatic stuff from JSONs&#41; nowadays.)
 
@@ -67,4 +67,4 @@ Icons directly from the base game belong to Firaxis, so I'm not sure we're legal
 
 One source I use constantly is [The Noun Project](https://thenounproject.com) - everything there is Creative Commons or open, so they can all be used!
 
-Credits for icons should go in the [Credits](https://github.com/${GITHUB_REPOSITORY}/tree/master/docs/Credits.md) page
+Credits for icons should go in the [Credits](https://github.com/yairm210/Unciv/tree/master/docs/Credits.md) page
