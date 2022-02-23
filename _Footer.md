@@ -1,1 +1,1 @@
-*To edit this wiki, open a pull request against the files under [/docs/wiki](https://github.com/yairm210/Unciv/tree/master/docs/wiki) in the main Unciv repository. ([Details](./From-code-to-deployment#updating-the-wiki))* 
+The wiki has been permanently moved to https://yairm210.github.io/Unciv/ - this page may be out of date
